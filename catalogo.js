@@ -1,5 +1,37 @@
 window.LUME = [
   {
+    "id": "nosso-lar",
+    "titulo": "Nosso Lar",
+    "autor": "André Luiz",
+    "credito": "Psicografia de Francisco Cândido Xavier",
+    "sinopse": "Ao despertar num lugar que não reconhece, o médico André Luiz precisa aprender a pedir ajuda. Na cidade que o acolhe, começa a descobrir o que significa cuidar dos outros.",
+    "capitulos": 50,
+    "chave": "lume-nosso-lar",
+    "capa": "arte/nosso-lar-0.jpg",
+    "partes": [
+      {
+        "nome": "A chegada",
+        "capitulo": 3,
+        "imagem": "arte/nosso-lar-1.jpg"
+      },
+      {
+        "nome": "Na casa de Lísias",
+        "capitulo": 19,
+        "imagem": "arte/nosso-lar-2.jpg"
+      },
+      {
+        "nome": "Nas Câmaras de Retificação",
+        "capitulo": 28,
+        "imagem": "arte/nosso-lar-3.jpg"
+      },
+      {
+        "nome": "O caminho de volta",
+        "capitulo": 43,
+        "imagem": "arte/nosso-lar-4.jpg"
+      }
+    ]
+  },
+  {
     "id": "os-mensageiros",
     "titulo": "Os Mensageiros",
     "autor": "André Luiz",
