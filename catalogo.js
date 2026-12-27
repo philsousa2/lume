@@ -1,5 +1,32 @@
 window.LUME = [
   {
+    "id": "os-mensageiros",
+    "titulo": "Os Mensageiros",
+    "autor": "André Luiz",
+    "credito": "Psicografia de Francisco Cândido Xavier",
+    "sinopse": "Em uma semana de viagem com Aniceto e Vicente, André Luiz descobre quanto trabalho pode haver por trás de uma visita, de uma prece e de um encontro em sonho.",
+    "capitulos": 51,
+    "chave": "lume-os-mensageiros",
+    "capa": "arte/os-mensageiros-0.jpg",
+    "partes": [
+      {
+        "nome": "Em Nosso Lar",
+        "capitulo": 1,
+        "imagem": "arte/os-mensageiros-1.jpg"
+      },
+      {
+        "nome": "No Posto de Socorro",
+        "capitulo": 16,
+        "imagem": "arte/os-mensageiros-2.jpg"
+      },
+      {
+        "nome": "A missão na Terra",
+        "capitulo": 33,
+        "imagem": "arte/os-mensageiros-3.jpg"
+      }
+    ]
+  },
+  {
     "id": "o-problema-do-ser-do-destino-e-da-dor",
     "titulo": "O Problema do Ser, do Destino e da Dor",
     "autor": "Léon Denis",
