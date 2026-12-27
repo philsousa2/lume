@@ -1,5 +1,32 @@
 window.LUME = [
   {
+    "id": "o-problema-do-ser-do-destino-e-da-dor",
+    "titulo": "O Problema do Ser, do Destino e da Dor",
+    "autor": "Léon Denis",
+    "credito": "Edição de leitura em português",
+    "sinopse": "O que resta de nós quando as lembranças falham? Léon Denis parte dos sonhos e da memória para investigar, sob a ótica espírita, a liberdade, a perda e a continuidade da vida.",
+    "capitulos": 27,
+    "chave": "lume-o-problema-do-ser-do-destino-e-da-dor",
+    "capa": "arte/o-problema-do-ser-do-destino-e-da-dor-0.jpg",
+    "partes": [
+      {
+        "nome": "O problema do ser",
+        "capitulo": 2,
+        "imagem": "arte/o-problema-do-ser-do-destino-e-da-dor-1.jpg"
+      },
+      {
+        "nome": "O problema do destino",
+        "capitulo": 14,
+        "imagem": "arte/o-problema-do-ser-do-destino-e-da-dor-2.jpg"
+      },
+      {
+        "nome": "As potências da alma",
+        "capitulo": 21,
+        "imagem": "arte/o-problema-do-ser-do-destino-e-da-dor-3.jpg"
+      }
+    ]
+  },
+  {
     "id": "memorias-de-um-suicida",
     "titulo": "Memórias de um Suicida",
     "autor": "Camilo Cândido Botelho",
