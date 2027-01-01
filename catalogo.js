@@ -1,5 +1,102 @@
 window.LUME = [
   {
+    "id": "o-evangelho-segundo-o-espiritismo",
+    "titulo": "O Evangelho segundo o Espiritismo",
+    "autor": "Allan Kardec",
+    "credito": "Edição de estudo · Lume",
+    "sinopse": "Como perdoar sem ignorar uma injustiça? Explore as parábolas e os ensinamentos de Jesus pela leitura de Kardec, com exemplos do cotidiano e perguntas para estudar sozinho ou em grupo.",
+    "capitulos": 28,
+    "chave": "lume-o-evangelho-segundo-o-espiritismo",
+    "capa": "arte/o-evangelho-segundo-o-espiritismo-0.jpg",
+    "partes": [
+      {
+        "nome": "Lei e vida espiritual",
+        "capitulo": 3,
+        "imagem": "arte/o-evangelho-segundo-o-espiritismo-1.jpg"
+      },
+      {
+        "nome": "Consolo e convivência",
+        "capitulo": 7,
+        "imagem": "arte/o-evangelho-segundo-o-espiritismo-2.jpg"
+      },
+      {
+        "nome": "Caridade e transformação",
+        "capitulo": 15,
+        "imagem": "arte/o-evangelho-segundo-o-espiritismo-3.jpg"
+      },
+      {
+        "nome": "Fé e discernimento",
+        "capitulo": 21,
+        "imagem": "arte/o-evangelho-segundo-o-espiritismo-4.jpg"
+      },
+      {
+        "nome": "Confiança e oração",
+        "capitulo": 27,
+        "imagem": "arte/o-evangelho-segundo-o-espiritismo-5.jpg"
+      }
+    ],
+    "categoria": "Obras de estudo",
+    "destaque": true
+  },
+  {
+    "id": "o-livro-dos-mediuns",
+    "titulo": "O Livro dos Médiuns",
+    "autor": "Allan Kardec",
+    "credito": "Edição de estudo · Lume",
+    "sinopse": "Como avaliar uma mensagem? Compare explicações, examine o papel do médium e estude os critérios de discernimento que Kardec propõe.",
+    "capitulos": 36,
+    "chave": "lume-o-livro-dos-mediuns",
+    "capa": "arte/o-livro-dos-mediuns-0.jpg",
+    "partes": [
+      {
+        "nome": "Noções preliminares",
+        "capitulo": 2,
+        "imagem": "arte/o-livro-dos-mediuns-1.jpg"
+      },
+      {
+        "nome": "Manifestações espíritas",
+        "capitulo": 6,
+        "imagem": "arte/o-livro-dos-mediuns-2.jpg"
+      }
+    ],
+    "categoria": "Obras de estudo",
+    "destaque": false
+  },
+  {
+    "id": "o-livro-dos-espiritos",
+    "titulo": "O Livro dos Espíritos",
+    "autor": "Allan Kardec",
+    "credito": "Edição de estudo · Lume",
+    "sinopse": "Das causas primárias às leis morais, percorra as perguntas de Kardec e compare as respostas. Busque uma questão pelo número e registre sua leitura.",
+    "capitulos": 29,
+    "chave": "lume-o-livro-dos-espiritos",
+    "capa": "arte/o-livro-dos-espiritos-0.jpg",
+    "partes": [
+      {
+        "nome": "Causas primárias",
+        "capitulo": 3,
+        "imagem": "arte/o-livro-dos-espiritos-1.jpg"
+      },
+      {
+        "nome": "Mundo espírita",
+        "capitulo": 7,
+        "imagem": "arte/o-livro-dos-espiritos-2.jpg"
+      },
+      {
+        "nome": "Leis morais",
+        "capitulo": 18,
+        "imagem": "arte/o-livro-dos-espiritos-3.jpg"
+      },
+      {
+        "nome": "Esperanças e consolações",
+        "capitulo": 30,
+        "imagem": "arte/o-livro-dos-espiritos-4.jpg"
+      }
+    ],
+    "categoria": "Obras de estudo",
+    "destaque": false
+  },
+  {
     "id": "nosso-lar",
     "titulo": "Nosso Lar",
     "autor": "André Luiz",
@@ -29,7 +126,9 @@ window.LUME = [
         "capitulo": 43,
         "imagem": "arte/nosso-lar-4.jpg"
       }
-    ]
+    ],
+    "categoria": "Demais obras",
+    "destaque": false
   },
   {
     "id": "os-mensageiros",
@@ -56,7 +155,9 @@ window.LUME = [
         "capitulo": 33,
         "imagem": "arte/os-mensageiros-3.jpg"
       }
-    ]
+    ],
+    "categoria": "Demais obras",
+    "destaque": false
   },
   {
     "id": "o-problema-do-ser-do-destino-e-da-dor",
@@ -83,7 +184,9 @@ window.LUME = [
         "capitulo": 21,
         "imagem": "arte/o-problema-do-ser-do-destino-e-da-dor-3.jpg"
       }
-    ]
+    ],
+    "categoria": "Demais obras",
+    "destaque": false
   },
   {
     "id": "memorias-de-um-suicida",
@@ -110,6 +213,8 @@ window.LUME = [
         "imagem": "arte/parte17.jpg",
         "capitulo": 17
       }
-    ]
+    ],
+    "categoria": "Demais obras",
+    "destaque": false
   }
 ];
