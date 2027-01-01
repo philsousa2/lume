@@ -1,4 +1,4 @@
-const base=new URL('./',self.location.href),prefix='lumia-'+base.pathname+'-',cacheName=prefix+'9321458934'
+const base=new URL('./',self.location.href),prefix='lumia-'+base.pathname+'-',cacheName=prefix+'icons2-9321458934'
 self.addEventListener('install',e=>e.waitUntil((async()=>{
 const c=await caches.open(cacheName)
 await c.addAll(['./','catalogo.js','lumia.js','app.webmanifest','icon192.png','icon512.png','apple.png','offline.html'])
@@ -28,3 +28,4 @@ const op=(async()=>{
 })()
 e.respondWith(op.then(x=>x.r));e.waitUntil(op.then(x=>x.save))
 })
+
